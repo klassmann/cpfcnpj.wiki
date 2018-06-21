@@ -37,7 +37,7 @@ func main() {
 		panic(fmt.Errorf("it is not a valid document: %v", cnpj))
 	}
 
-	// Clean output
+	// Cleaned output
 	fmt.Printf("%v\n", cnpj)
 	// Output: 70082591000179
 
